@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TaskFlow</title>
+</head>
+
+<body>
+    <main>
+        <section id="form-section" class="form-section">
+            <div class="form-header">
+                <h1> Create Task </h1>
+            </div>
+            <form action="">
+                <div>
+                    <label for="task"> Task: </label>
+                    <input type="text" name="task" id="task" required>
+                </div>
+                <div>
+                    <label for="category"> Category: </label>
+                    <input type="text" name="category" id="category" required>
+                </div>
+                <div>
+                    <button type="submit"> Create Task </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="mini-dashboard" class="mini-dashboard">
+            <div class="dashboard-header">
+                <h1> Dashboard </h1>
+            </div>
+            <div class="filter-nav">
+                <ul>
+                    <li> <a href="" class="active"> All </a> </li>
+                </ul>
+            </div>
+
+            <div class="header">
+                <div> Task ID </div>
+                <div> Task Name </div>
+                <div> Task Category </div>
+                <div> Status </div> 
+                 <div> Actions </div>
+            </div>
+
+            <div class="leaderboards">
+                
+                <!-- <div class="list">
+                <div> 1 </div>
+                <div> Task Name </div>
+                <div> Task Category </div>
+                <div> 
+                    <label for="status">
+                        <select name="status" id="status" required>
+                            <option value="Pending"> Pending </option>
+                            <option value="Complete"> Complete </option>
+                        </select> 
+                    </div>
+                <div> 
+                    <button class="complete-btn"> Complete </button>
+                    <button class="delete-btn"> Delete </button>
+                </div>
+            </div>
+
+            <div class="list">
+                <div> 2 </div>
+                <div> Task Name </div>
+                <div> Task Category </div>
+                <div> 
+                    <label for="status">
+                    <select name="status" id="status" required>
+                        <option value="Pending"> Pending </option>
+                        <option value="Complete"> Done </option>
+                    </select>
+                    </label> 
+                </div>
+                <div> 
+                    <button class="complete-btn"> Complete </button>
+                    <button class="delete-btn"> Delete </button>
+                </div>
+            </div>
+        </div> -->
+        </section>
+        <section class="save-btn">
+            <button> Save </button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
